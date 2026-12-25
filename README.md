@@ -4,7 +4,7 @@
 
 以隨機 Level 和逐層戰鬥為核心的單人挑戰模式。
 
-[下載最新版](https://github.com/TWXAXA/backrooms-endless-combat/releases/latest)
+[下載最新版](https://github.com/Hulin-Backrooms-Mods/backrooms-endless-combat/releases/latest)
 
 ## 功能
 
@@ -16,7 +16,7 @@
 ## 安裝
 
 1. 安裝與遊戲相容的 BepInEx 5 Mono，啟動一次後關閉遊戲。
-2. 從 [Releases](https://github.com/TWXAXA/backrooms-endless-combat/releases) 下載 BackroomsEndlessCombat-0.1.2.zip。
+2. 從 [Releases](https://github.com/Hulin-Backrooms-Mods/backrooms-endless-combat/releases) 下載 BackroomsEndlessCombat-0.1.2.zip。
 3. 解壓縮至遊戲根目錄，合併 BepInEx/plugins。移除同模組的舊版 DLL 後再啟動。
 
 ## 注意事項
