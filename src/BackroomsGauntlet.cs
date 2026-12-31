@@ -12,7 +12,7 @@ using BackroomsWorkshop;
 
 namespace BackroomsGauntlet
 {
-    [BepInPlugin(PluginId, "Backrooms Endless Combat", "0.1.2")]
+    [BepInPlugin(PluginId, "Backrooms Endless Combat", "0.1.3")]
     public sealed class Gauntlet : BaseUnityPlugin
     {
         private const string PluginId = "local.hulin.endlesscombat";

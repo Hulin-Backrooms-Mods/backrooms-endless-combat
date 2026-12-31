@@ -1,6 +1,6 @@
 # Backrooms Endless Combat
 
-**後室無限戰鬥** · v0.1.2
+**後室無限戰鬥** · v0.1.3
 
 以隨機 Level 和逐層戰鬥為核心的單人挑戰模式。
 
@@ -16,7 +16,7 @@
 ## 安裝
 
 1. 安裝與遊戲相容的 BepInEx 5 Mono，啟動一次後關閉遊戲。
-2. 從 [Releases](https://github.com/Hulin-Backrooms-Mods/backrooms-endless-combat/releases) 下載 BackroomsEndlessCombat-0.1.2.zip。
+2. 從 [Releases](https://github.com/Hulin-Backrooms-Mods/backrooms-endless-combat/releases) 下載 BackroomsEndlessCombat-0.1.3.zip。
 3. 解壓縮至遊戲根目錄，合併 BepInEx/plugins。移除同模組的舊版 DLL 後再啟動。
 
 ## 注意事項
@@ -30,7 +30,9 @@ src 包含 C# 原始碼。編譯需使用合法安裝的遊戲及 BepInEx 參考
 
 非官方模組。
 
+
 ## 版本驗證
 
-離線測試副本保留 v0.1.2。Steam Build 27684292 的完整跑塔流程尚未實測。
+以 Steam build 27806008 參考組件編譯，隔離副本確認模組初始化。完整遊戲流程尚未逐項實測。
 
+需安裝開發者模式模組。
